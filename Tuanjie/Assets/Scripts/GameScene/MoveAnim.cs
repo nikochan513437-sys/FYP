@@ -7,7 +7,7 @@ public class MoveAnim : MonoBehaviour
     public GameObject Lift;
     public Vector3 counterTarget;
     public Vector3 liftTarget;
-    public float duration = 5f;
+    public float duration;
 
     void Start()
     {
