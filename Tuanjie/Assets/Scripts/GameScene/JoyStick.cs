@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
+[RequireComponent(typeof(XRSimpleInteractable))]
 public class JoyStick : MonoBehaviour
 {
     public enum JoystickDir
@@ -18,13 +19,8 @@ public class JoyStick : MonoBehaviour
     public Vector3 leftEuler;
     public Vector3 rightEuler;
 
-    [Header("轴向映射（根据实际面板方向调整）")]
-    public bool swapXZ = false;      // 如果前后左右轴颠倒，勾选此项
-    public float leftSign = -1f;     // 左方向对应的符号（-1 或 1）
-    public float backSign = -1f;     // 后方向对应的符号（-1 或 1）
-
     [Header("触发阈值与平滑")]
-    public float moveThreshold = 0.025f; // 建议先用 0.025m，更容易触发
+    public float moveThreshold = 0.025f;
     public bool smoothMove = true;
     public float smoothSpeed = 18f;
 
@@ -33,40 +29,86 @@ public class JoyStick : MonoBehaviour
     public bool isActive = false;
     public Vector3 debugLocalDelta;
 
+    private XRSimpleInteractable _interactable;
     private Transform _handTransform;
-    private Quaternion _baseRotation; // 接触瞬间记录的基准姿态，不随摇杆转动而偏移
     private Vector3 _grabStartHandPos;
+    private Vector3 _lockedRight;
+    private Vector3 _lockedForward;
+
+    private void Awake()
+    {
+        _interactable = GetComponent<XRSimpleInteractable>();
+    }
 
     private void Reset()
     {
         centerEuler = transform.localEulerAngles;
     }
 
-    // 绑定到 Hover Entered 或 Select Entered（有参版本）
     public void OnStartControl(BaseInteractionEventArgs args)
     {
         if (args.interactorObject != null)
         {
-            _handTransform = args.interactorObject.transform;
-            _grabStartHandPos = _handTransform.position;
-            _baseRotation = transform.rotation;
-            isActive = true;
+            StartControlWithHand(args.interactorObject.transform);
         }
     }
 
-    // 绑定到 Hover Exited 或 Select Exited（有参版本）
     public void OnStopControl(BaseInteractionEventArgs args)
     {
         StopControl();
     }
 
-    // 无参备用方法，方便在 Inspector 直接选
-    public void StopControl()
+    // 无参接口：可在 Inspector 的 Hover Entered / Select Entered 中直接绑定
+    public void ActivateJoystick()
+    {
+        Transform foundHand = null;
+
+        if (_interactable != null)
+        {
+            if (_interactable.interactorsHovering.Count > 0)
+                foundHand = _interactable.interactorsHovering[0].transform;
+            else if (_interactable.interactorsSelecting.Count > 0)
+                foundHand = _interactable.interactorsSelecting[0].transform;
+        }
+
+        StartControlWithHand(foundHand);
+    }
+
+    // 无参接口：可在 Inspector 的 Hover Exited / Select Exited 中直接绑定
+    public void DeactivateJoystick()
+    {
+        StopControl();
+    }
+
+    private void StartControlWithHand(Transform hand)
+    {
+        _handTransform = hand;
+        if (_handTransform != null)
+        {
+            _grabStartHandPos = _handTransform.position;
+        }
+
+        LockCameraHorizontalAxes();
+        isActive = true;
+    }
+
+    private void StopControl()
     {
         _handTransform = null;
         isActive = false;
         currentDir = JoystickDir.Center;
         debugLocalDelta = Vector3.zero;
+    }
+
+    private void LockCameraHorizontalAxes()
+    {
+        Transform cam = Camera.main != null ? Camera.main.transform : transform;
+
+        _lockedRight = Vector3.ProjectOnPlane(cam.right, Vector3.up).normalized;
+        _lockedForward = Vector3.ProjectOnPlane(cam.forward, Vector3.up).normalized;
+
+        if (_lockedRight.sqrMagnitude < 0.001f) _lockedRight = Vector3.right;
+        if (_lockedForward.sqrMagnitude < 0.001f) _lockedForward = Vector3.forward;
     }
 
     private void Update()
@@ -99,22 +141,14 @@ public class JoyStick : MonoBehaviour
     private JoystickDir EvaluateDirection()
     {
         Vector3 worldDelta = _handTransform.position - _grabStartHandPos;
-        // 忽略上下(Y)高度差，只看水平面上的移动
         worldDelta.y = 0f;
 
-        Transform refCam = Camera.main != null ? Camera.main.transform : transform;
+        float rightMove = Vector3.Dot(worldDelta, _lockedRight);
+        float forwardMove = Vector3.Dot(worldDelta, _lockedForward);
 
-        // 取得相机水平面上的“右”和“前”方向
-        Vector3 camRight = Vector3.ProjectOnPlane(refCam.right, Vector3.up).normalized;
-        Vector3 camForward = Vector3.ProjectOnPlane(refCam.forward, Vector3.up).normalized;
-
-        // 投影到玩家视角的 左右 与 前后
-        float rightMove = Vector3.Dot(worldDelta, camRight);   // > 0 往玩家右边移，< 0 往玩家左边移
-        float forwardMove = Vector3.Dot(worldDelta, camForward); // > 0 往前推，< 0 往后拉
-
-        float leftVal = -rightMove;   // > 0 表示往左
-        float rightVal = rightMove;   // > 0 表示往右
-        float backVal = -forwardMove; // > 0 表示往后
+        float leftVal = -rightMove;
+        float rightVal = rightMove;
+        float backVal = -forwardMove;
 
         debugLocalDelta = new Vector3(rightMove, 0f, forwardMove);
 

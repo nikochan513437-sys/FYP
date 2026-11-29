@@ -16232,9 +16232,6 @@ MonoBehaviour:
   backEuler: {x: -50, y: 90, z: -90}
   leftEuler: {x: -110, y: 0, z: 0}
   rightEuler: {x: -70, y: 0, z: 0}
-  swapXZ: 0
-  leftSign: -1
-  backSign: -1
   moveThreshold: 0.04
   smoothMove: 1
   smoothSpeed: 15
