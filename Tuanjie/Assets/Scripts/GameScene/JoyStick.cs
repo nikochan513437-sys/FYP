@@ -58,7 +58,6 @@ public class JoyStick : MonoBehaviour
         StopControl();
     }
 
-    // 无参接口：可在 Inspector 的 Hover Entered / Select Entered 中直接绑定
     public void ActivateJoystick()
     {
         Transform foundHand = null;
@@ -71,10 +70,12 @@ public class JoyStick : MonoBehaviour
                 foundHand = _interactable.interactorsSelecting[0].transform;
         }
 
-        StartControlWithHand(foundHand);
+        if (foundHand != null)
+        {
+            StartControlWithHand(foundHand);
+        }
     }
 
-    // 无参接口：可在 Inspector 的 Hover Exited / Select Exited 中直接绑定
     public void DeactivateJoystick()
     {
         StopControl();
@@ -113,6 +114,7 @@ public class JoyStick : MonoBehaviour
 
     private void Update()
     {
+       
         if (isActive && _handTransform != null)
         {
             currentDir = EvaluateDirection();
