@@ -8,9 +8,11 @@ public class MoveAnim : MonoBehaviour
     public Vector3 counterTarget;
     public Vector3 liftTarget;
     public float duration;
+    public static bool animDone;
 
     void Start()
     {
+        animDone = false;
         StartCoroutine(MoveOverTime());
     }
 
@@ -27,5 +29,7 @@ public class MoveAnim : MonoBehaviour
             Lift.transform.position = Vector3.Lerp(liftStart, liftTarget, t);
             yield return null;
         }
+        Debug.Log("anim finished");
+        animDone = true;
     }
 }
