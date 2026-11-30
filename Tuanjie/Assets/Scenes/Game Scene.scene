@@ -2246,7 +2246,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.477
+      value: -6.4920683
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2254,11 +2254,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.347
+      value: 8.363225
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.4258818
+      value: 0.8002156
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalRotation.x
@@ -2266,7 +2266,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9047789
+      value: 0.5997125
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalRotation.z
@@ -2278,7 +2278,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 129.587
+      value: 73.699
       objectReference: {fileID: 0}
     - target: {fileID: 5071176248428277662, guid: 2f6fe8f488e736d47952aca0586da162, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -3588,6 +3588,7 @@ MonoBehaviour:
   Player: {fileID: 1275548313}
   PlayerMovement: {fileID: 926041392}
   DetactLine: {fileID: 1555973576}
+  ButtonCheck: {fileID: 0}
 --- !u!114 &1155010020
 MonoBehaviour:
   m_ObjectHideFlags: 0
