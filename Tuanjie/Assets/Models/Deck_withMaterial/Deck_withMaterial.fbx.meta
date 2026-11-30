@@ -1,0 +1,714 @@
+fileFormatVersion: 2
+guid: Wn8b4COvU3jYWM4M2IGRH7PLSRp5DtZ0uLqhKA4SYlKgg9N2RYc5/cY=
+ModelImporter:
+  serializedVersion: 22361
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 10Wall6
+    second: {fileID: 2100000, guid: c55702e3e45fe724ebd9a27610d0ab7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 11Wall7
+    second: {fileID: 2100000, guid: c204678055560834a97b4d97749dcd8e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 8Wall4
+    second: {fileID: 2100000, guid: aa1be69ffd9415945adce67e6ea9bc65, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor
+    second: {fileID: 2100000, guid: acf398b4060e29940bd714e78e6bb6c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wall
+    second: {fileID: 2100000, guid: f8ca893e2ee901746b77d85b1fd34da0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 8179631f3bfe88f458f14dcb0d7e2d0d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: d1e1e6f7ac79d7f4b83ffc0d451bb300, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.002
+    second: {fileID: 2100000, guid: 46cb94328eef6dd4bbe897c6ed9af6d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1000
+    second: {fileID: 2100000, guid: 75d7bee7c181b714a9fb7b91ffcbb014, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1100
+    second: {fileID: 2100000, guid: 5944a5aafce56574d9ac52c66ca64859, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1200
+    second: {fileID: 2100000, guid: 44599e1a25ba7da48b154b576c7c8f0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1300
+    second: {fileID: 2100000, guid: 338295a17b9f24e429b23dd2657a6007, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1400
+    second: {fileID: 2100000, guid: 7d39eb91edb474049b8a980715c4ed64, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1500
+    second: {fileID: 2100000, guid: fdaec837f65b57c4bbe8f9204057e150, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1600
+    second: {fileID: 2100000, guid: 9ba9663147248b34a9714626b3d343bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1700
+    second: {fileID: 2100000, guid: e877c667f763c3743ad71cf9e9b1ea65, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _1800
+    second: {fileID: 2100000, guid: 04bac39fef9c18a4fabdcc0e177f1e64, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _2000
+    second: {fileID: 2100000, guid: a57a99035a7c4594f87c80203fc677bb, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 10Wall6
+    second: {fileID: 2800000, guid: 29846a98d333b0e439a407b38a6f5c7d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 11Wall7
+    second: {fileID: 2800000, guid: 48b1c286c03cb55489af7353a0a0769c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 12Wall8
+    second: {fileID: 2800000, guid: 96a5f8a723f803041b3a031db0c2f9bd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 8Wall4
+    second: {fileID: 2800000, guid: 8a6f7038e4a0b3a498931c39f2462824, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 9Wall5
+    second: {fileID: 2800000, guid: 5b1821f341ffff248a73b230337204d6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Floor2
+    second: {fileID: 2800000, guid: c2bca9f11dcda9e4e93949f05dfd18b7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1000
+    second: {fileID: 2800000, guid: 248d1aea6050dab46a4667702eb97df9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1100
+    second: {fileID: 2800000, guid: 70f79c37381d8fc42b3814857d7871c6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1200
+    second: {fileID: 2800000, guid: 7a479fdcc8084034e96de7be8df841f3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1300
+    second: {fileID: 2800000, guid: cee0d84f4b0e5bd47a62e5d0f874c856, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1400
+    second: {fileID: 2800000, guid: b15ef3d334256494e9bc077df0cfeb47, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1500
+    second: {fileID: 2800000, guid: ca8d9e3e383902d4ea46b0e4f7e3bada, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1600
+    second: {fileID: 2800000, guid: c31140b0d7c05c542969a58f06fdee38, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1700
+    second: {fileID: 2800000, guid: 6259ffb101a35c345913e9a9dac47705, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _1800
+    second: {fileID: 2800000, guid: 62d3f1dd60b9a4446be78e479a1689b6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: _2000
+    second: {fileID: 2800000, guid: 7f0f4f56c048152418cc59af525eb3e0, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    aCLCompressionLevel: 3
+    aCLCurvePrecision: 0.01
+    aCLFastSampleMode: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+    tuanjieGIEnable: 0
+    tuanjieGIGenSDFFactor: 1
+    tuanjieGIGenSDFBias: 0.25
+    tuanjieGIDoubleSidedMode: 0
+    tuanjieGIGenFacetNums: 12
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    totalVerticesCount: 15891
+    totalTrianglesCount: 16107
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  virtualGeometry:
+    virtualGeometry: 0
+    hasBoneWeight: 0
+    useTransparent: 0
+    setVGForeachMesh: 0
+    isFirstUse: 1
+    virtualGeometrySettings:
+      generateGeometryBuffer: 0
+      surfaceCompensation: 0
+      allMeshUse: 1
+      ignoreSimpleMesh: 0
+      transformScaleState: 0
+      isPossibleOverflow: 0
+    virtualGeometryPlatformSettings:
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: DefaultVirtualGeometryPlatform
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: Standalone
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: iPhone
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: Android
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    selectedVGMeshes:
+    - index: 0
+      meshName: 8Wall4
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 1
+      meshName: Cylinder
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 2
+      meshName: Cylinder.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 3
+      meshName: Cylinder.002
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 4
+      meshName: Cylinder.003
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 5
+      meshName: Cylinder.004
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 6
+      meshName: Cylinder.005
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 7
+      meshName: Cylinder.006
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 8
+      meshName: Cylinder.007
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 9
+      meshName: Cylinder.008
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 10
+      meshName: Cylinder.009
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 11
+      meshName: Cylinder.010
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 12
+      meshName: Lamp.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 13
+      meshName: Lamp.002
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 14
+      meshName: Lamp.003
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 15
+      meshName: Lamp.004
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 16
+      meshName: Lamp.005
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 17
+      meshName: Lamp.006
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 18
+      meshName: Lamp.007
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 19
+      meshName: Lamp.008
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 20
+      meshName: Lamp.009
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 21
+      meshName: Lamp.010
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 22
+      meshName: Lamp.011
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 23
+      meshName: _1000.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 24
+      meshName: _1100.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 25
+      meshName: _1200.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 26
+      meshName: _1300.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 27
+      meshName: _1400.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 28
+      meshName: _1500.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 29
+      meshName: _1600.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 30
+      meshName: _1700.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 31
+      meshName: _1800.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 32
+      meshName: _2000.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 33
+      meshName: vent
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 34
+      meshName: vent.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 35
+      meshName: vent.002
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 36
+      meshName: vent.003
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 37
+      meshName: vent.004
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 38
+      meshName: vent.005
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 39
+      meshName: vent.006
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 40
+      meshName: vent.007
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 41
+      meshName: vent.008
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 42
+      meshName: vent.009
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 43
+      meshName: vent.010
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    supportVGMeshes:
+    - index: 0
+      meshName: 8Wall4
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 1
+      meshName: Cylinder
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 2
+      meshName: Cylinder.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 3
+      meshName: Cylinder.002
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 4
+      meshName: Cylinder.003
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 5
+      meshName: Cylinder.004
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 6
+      meshName: Cylinder.005
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 7
+      meshName: Cylinder.006
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 8
+      meshName: Cylinder.007
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 9
+      meshName: Cylinder.008
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 10
+      meshName: Cylinder.009
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 11
+      meshName: Cylinder.010
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 12
+      meshName: Lamp.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 13
+      meshName: Lamp.002
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 14
+      meshName: Lamp.003
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 15
+      meshName: Lamp.004
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 16
+      meshName: Lamp.005
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 17
+      meshName: Lamp.006
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 18
+      meshName: Lamp.007
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 19
+      meshName: Lamp.008
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 20
+      meshName: Lamp.009
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 21
+      meshName: Lamp.010
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 22
+      meshName: Lamp.011
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 23
+      meshName: _1000.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 24
+      meshName: _1100.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 25
+      meshName: _1200.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 26
+      meshName: _1300.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 27
+      meshName: _1400.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 28
+      meshName: _1500.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 29
+      meshName: _1600.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 30
+      meshName: _1700.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 31
+      meshName: _1800.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 32
+      meshName: _2000.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 33
+      meshName: vent
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 34
+      meshName: vent.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 35
+      meshName: vent.002
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 36
+      meshName: vent.003
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 37
+      meshName: vent.004
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 38
+      meshName: vent.005
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 39
+      meshName: vent.006
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 40
+      meshName: vent.007
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 41
+      meshName: vent.008
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 42
+      meshName: vent.009
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 43
+      meshName: vent.010
+      lodLevel: 0
+      meshGeometryBuffer: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  overrideDefaultPose: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    namedPoseList:
+    - name: Default
+      skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    defaultPoseIndex: -1
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
