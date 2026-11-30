@@ -637,6 +637,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3904471525139099824, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4343660526480754339, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_RequirePokeFilter
       value: 0
@@ -654,10 +658,7 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1767192434, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 21595581}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
-      insertIndex: 1
-      addedObject: {fileID: 1275548320}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
 --- !u!1 &341351544
 GameObject:
@@ -2081,56 +2082,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2534964839176971238, guid: d2b61ed2883380349b4342410c2ddf1a, type: 3}
---- !u!1 &1040360634
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 7
-  m_Component:
-  - component: {fileID: 1040360635}
-  - component: {fileID: 1040360636}
-  m_Layer: 0
-  m_HasEditorInfo: 1
-  m_Name: GameManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1040360635
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1040360634}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1040360636
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1040360634}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ed8abc91eb8805f428479f89d81821a6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Counter: {fileID: 1604710868}
-  Lift: {fileID: 428411236}
-  counterTarget: {x: 0, y: -0.32, z: 0}
-  liftTarget: {x: 0, y: -0.06, z: 0}
-  duration: 5
 --- !u!1 &1093633919
 GameObject:
   m_ObjectHideFlags: 0
@@ -2299,9 +2250,10 @@ GameObject:
   - component: {fileID: 1155010018}
   - component: {fileID: 1155010019}
   - component: {fileID: 1155010020}
+  - component: {fileID: 1155010021}
   m_Layer: 0
   m_HasEditorInfo: 1
-  m_Name: TutorialGameScript
+  m_Name: TutorialGameManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2356,6 +2308,23 @@ MonoBehaviour:
   canvas3: {fileID: 496882888}
   canvas4: {fileID: 341351544}
   canvas5: {fileID: 457680821}
+--- !u!114 &1155010021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155010017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed8abc91eb8805f428479f89d81821a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Counter: {fileID: 1604710868}
+  Lift: {fileID: 428411236}
+  counterTarget: {x: 0, y: -0.32, z: 0}
+  liftTarget: {x: 0, y: -0.06, z: 0}
+  duration: 5
 --- !u!1 &1182636655
 GameObject:
   m_ObjectHideFlags: 0
@@ -2427,7 +2396,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "Press the\r SYSTEM POWER button to\r turn on the operating\r system. "
+  m_Text: Waiting for the lifting platform to rise into position
 --- !u!222 &1182636658
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2478,27 +2447,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
   m_PrefabInstance: {fileID: 334320715}
   m_PrefabAsset: {fileID: 0}
---- !u!65 &1275548320
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1275548313}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 2, z: 1}
-  m_Center: {x: 0, y: 1, z: 0}
 --- !u!114 &1310839407
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16639,7 +16587,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 705507995}
-  - {fileID: 1040360635}
+  - {fileID: 1155010018}
   - {fileID: 163795572}
   - {fileID: 948210258}
   - {fileID: 1931297404}
@@ -16648,7 +16596,6 @@ SceneRoots:
   - {fileID: 213344515}
   - {fileID: 1604710869}
   - {fileID: 1848185342}
-  - {fileID: 1155010018}
   - {fileID: 1210010559}
   - {fileID: 543450652742849307}
   - {fileID: 663075341}

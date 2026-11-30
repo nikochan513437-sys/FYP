@@ -13,18 +13,15 @@ public class JoyStick : MonoBehaviour
         Right
     }
 
-    [Header("预设角度（Local Euler Angles）")]
     public Vector3 centerEuler;
     public Vector3 backEuler;
     public Vector3 leftEuler;
     public Vector3 rightEuler;
 
-    [Header("触发阈值与平滑")]
     public float moveThreshold = 0.025f;
     public bool smoothMove = true;
     public float smoothSpeed = 18f;
 
-    [Header("调试查看")]
     public JoystickDir currentDir = JoystickDir.Center;
     public bool isActive = false;
     public Vector3 debugLocalDelta;
