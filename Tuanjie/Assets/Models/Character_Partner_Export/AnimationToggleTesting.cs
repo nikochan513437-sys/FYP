@@ -1,3 +1,4 @@
+using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 
 public class AnimationToggle : MonoBehaviour
@@ -23,12 +24,20 @@ public class AnimationToggle : MonoBehaviour
         if (Input.GetKeyDown(interactKey))
         {
             // Change False to True or True to False
-            isAnimating = !isAnimating;
+             AnimationPlayLoop(!isAnimating);
+        }
+    }
+    public void AnimationPlayOnce()//not work because animation is loop
+    {
+        animator.Play(boolParameterName, 0, 0f);
+    }
+    public void AnimationPlayLoop(bool state)//use this to play animation loop
+    {
+        isAnimating = state;
 
-            if (animator != null)
-            {
-                animator.SetBool(boolParameterName, isAnimating);
-            }
+        if (animator != null)
+        {
+            animator.SetBool(boolParameterName, isAnimating);
         }
     }
 }
