@@ -208,7 +208,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.37
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3989,7 +3989,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Counter: {fileID: 1604710868}
   Lift: {fileID: 428411236}
-  counterTarget: {x: 0, y: -0.32, z: 0}
+  counterTarget: {x: 0, y: 0, z: 0}
   liftTarget: {x: 0, y: -0.06, z: 0}
   duration: 5
 --- !u!114 &1155010022
@@ -4578,7 +4578,7 @@ Transform:
   m_GameObject: {fileID: 1604710868}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -4.9999995, z: 0}
+  m_LocalPosition: {x: 0, y: -4.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6525,8 +6525,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.021638304, y: 0.021105321, z: 0.05351353}
-  m_Center: {x: -0.018722262, y: -0.03311148, z: 0.04698346}
+  m_Size: {x: 0.027298167, y: 0.026625777, z: 0.053133164}
+  m_Center: {x: -0.018722745, y: -0.03311179, z: 0.046793733}
 --- !u!114 &2128586888
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6673,6 +6673,8 @@ MonoBehaviour:
   JoyStick: {fileID: 2128586888}
   Cargo: {fileID: 1977791580}
   gameTutorialLoading: {fileID: 1155010019}
+  moveSpeed: 1.5
+  targetZ: 8
 --- !u!1001 &2130424978
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6699,7 +6701,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.96
+      value: 0.83
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6732,6 +6734,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -5754084199372789682, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
+      propertyPath: m_Mesh
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
       propertyPath: m_Name
@@ -6774,11 +6780,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 2212009239438826721, guid: ba726c85dd8d0204cafdebbc7ca1202f, type: 3}
 --- !u!1001 &2144331568

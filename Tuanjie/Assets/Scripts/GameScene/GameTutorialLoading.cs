@@ -71,7 +71,7 @@ public class GameTutorialLoading : MonoBehaviour
         {
             Stage6();
         }
-        if (gameStage == 6 && modeCorrect)
+        if (gameStage == 7 && modeCorrect)
         {
             Stage7();
         }
@@ -195,7 +195,6 @@ public class GameTutorialLoading : MonoBehaviour
         {
             ChangeHintText("Now drag the joystick to IN");
             doOnce = true;
-            AnimationToggle.AnimationPlayLoop(true);
         }
     }
 }
