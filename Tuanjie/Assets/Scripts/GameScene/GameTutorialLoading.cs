@@ -212,9 +212,10 @@ public class GameTutorialLoading : MonoBehaviour
             ChangeHintText("Now drag the joystick to LEFT");
             doOnce = true;
         }
-        if (cargoHandling.reached1)
+        if (cargoHandling.reached2)
         {
             stageFinish = true;
+            ChangeHintText("Congratulation! You complted this tutorial");
         }
     }
 }

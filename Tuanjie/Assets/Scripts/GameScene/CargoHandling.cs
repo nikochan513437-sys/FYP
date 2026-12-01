@@ -12,49 +12,97 @@ public class CargoHandling : MonoBehaviour
     public float targetX = 15f;
 
     private bool _movingBackward = false;
-    private bool _hasStopped = false;
-    private float _moveSign = 1f;
+    private bool _movingLeft = false;
+
+    private float _moveSignZ = 1f;
+    private float _moveSignX = 1f;
+
     public bool reached1;
+    public bool reached2;
 
     private void Start()
     {
         if (Cargo != null)
         {
-            _moveSign = Cargo.transform.position.z <= targetZ ? 1f : -1f;
+            _moveSignZ = Cargo.transform.position.z <= targetZ ? 1f : -1f;
+            _moveSignX = Cargo.transform.position.x <= targetX ? 1f : -1f;
         }
     }
 
     private void Update()
     {
-        if (gameTutorialLoading == null || gameTutorialLoading.gameStage == 7) return;
-        if (Cargo == null || JoyStick == null || _hasStopped) return;
+        if (Cargo == null || JoyStick == null || gameTutorialLoading == null) return;
 
-        if (JoyStick.isBack || JoyStick.currentDir == JoyStick.JoystickDir.Back)
+        if (gameTutorialLoading.gameStage == 7)
         {
-            _movingBackward = true;
+            if (JoyStick.isBack || JoyStick.currentDir == JoyStick.JoystickDir.Back)
+            {
+                _movingBackward = true;
+            }
+            else
+            {
+                _movingBackward = false;
+            }
         }
-        else {
+        else if (gameTutorialLoading.gameStage != 7)
+        {
             _movingBackward = false;
+        }
+
+        if (gameTutorialLoading.gameStage == 8)
+        {
+            if (JoyStick.currentDir == JoyStick.JoystickDir.Left)
+            {
+                _movingLeft = true;
+            }
+            else
+            {
+                _movingLeft = false;
+            }
+        }
+        else if (gameTutorialLoading.gameStage != 8)
+        {
+            _movingLeft = false;
         }
 
         if (_movingBackward)
         {
             Vector3 pos = Cargo.transform.position;
-            float nextZ = pos.z + _moveSign * moveSpeed * Time.deltaTime;
+            float nextZ = pos.z + _moveSignZ * moveSpeed * Time.deltaTime;
 
-            reached1 = (_moveSign > 0f && nextZ >= targetZ) ||
-                           (_moveSign < 0f && nextZ <= targetZ);
+            reached1 = (_moveSignZ > 0f && nextZ >= targetZ) ||
+                       (_moveSignZ < 0f && nextZ <= targetZ);
 
             if (reached1)
             {
                 pos.z = targetZ;
                 Cargo.transform.position = pos;
                 _movingBackward = false;
-                _hasStopped = true;
             }
             else
             {
                 pos.z = nextZ;
+                Cargo.transform.position = pos;
+            }
+        }
+
+        if (_movingLeft)
+        {
+            Vector3 pos = Cargo.transform.position;
+            float nextX = pos.x + _moveSignX * moveSpeed * Time.deltaTime;
+
+            reached2 = (_moveSignX > 0f && nextX >= targetX) ||
+                       (_moveSignX < 0f && nextX <= targetX);
+
+            if (reached2)
+            {
+                pos.x = targetX;
+                Cargo.transform.position = pos;
+                _movingLeft = false;
+            }
+            else
+            {
+                pos.x = nextX;
                 Cargo.transform.position = pos;
             }
         }
