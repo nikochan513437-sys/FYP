@@ -130,7 +130,7 @@ public class GameTutorialLoading : MonoBehaviour
     {
         if (!doOnce)
         {
-            ChangeHintText("Press the ZONE SELECT button to next step");
+            ChangeHintText("Now is loading session, so press the LOAD button the select loading mode");
             worldCanvasControl.ControlWorldObj("On", 4);
             doOnce = true;
         }
@@ -145,7 +145,7 @@ public class GameTutorialLoading : MonoBehaviour
     {
         if (!doOnce)
         {
-            ChangeHintText("Press the ZONE SELECT button to next step");
+            ChangeHintText("Press the LOAD button to select loading mode");
             worldCanvasControl.ControlWorldObj("On", 5);
             doOnce = true;
         }
