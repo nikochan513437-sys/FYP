@@ -6575,7 +6575,7 @@ MonoBehaviour:
   backLocalPos: {x: -0.781, y: -4.451, z: 0.27111173}
   leftLocalPos: {x: -0.475, y: -4.586, z: 0.618}
   rightLocalPos: {x: -0.475, y: -3.932, z: 0.159}
-  moveThreshold: 0.04
+  moveThreshold: 0.06
   maxHandDistance: 0.35
   smoothMove: 1
   smoothSpeed: 15
