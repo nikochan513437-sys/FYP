@@ -15,27 +15,23 @@ public class JoyStick : MonoBehaviour
         Right
     }
 
-    [Header("预设旋转角度（Local Euler Angles）")]
     public Vector3 centerEuler;
     public Vector3 forwardEuler;
     public Vector3 backEuler;
     public Vector3 leftEuler;
     public Vector3 rightEuler;
 
-    [Header("预设局部位置偏移（Local Position）")]
     public Vector3 centerLocalPos;
     public Vector3 forwardLocalPos;
     public Vector3 backLocalPos;
     public Vector3 leftLocalPos;
     public Vector3 rightLocalPos;
 
-    [Header("触发阈值与平滑")]
     public float moveThreshold = 0.025f;
     public float maxHandDistance = 0.6f;
     public bool smoothMove = true;
     public float smoothSpeed = 18f;
 
-    [Header("调试查看")]
     public JoystickDir currentDir = JoystickDir.Center;
     public bool isActive = false;
     public Vector3 debugAxisDelta;
@@ -46,6 +42,9 @@ public class JoyStick : MonoBehaviour
     private Vector3 _grabStartHandPos;
     private Vector3 _lockedRight;
     private Vector3 _lockedForward;
+
+    public bool isBack, isForward, isRight, isLeft, isCenter;
+
 
     private void Awake()
     {
@@ -133,6 +132,7 @@ public class JoyStick : MonoBehaviour
         }
 
         currentDir = isActive ? EvaluateDirection() : JoystickDir.Center;
+        SyncDirectionBools(currentDir);
 
         Vector3 targetEuler = GetPresetEuler(currentDir);
         Vector3 targetLocalPos = GetPresetLocalPos(currentDir);
@@ -156,6 +156,15 @@ public class JoyStick : MonoBehaviour
                 t
             );
         }
+    }
+
+    private void SyncDirectionBools(JoystickDir dir)
+    {
+        isCenter = dir == JoystickDir.Center;
+        isForward = dir == JoystickDir.Forward;
+        isBack = dir == JoystickDir.Back;
+        isLeft = dir == JoystickDir.Left;
+        isRight = dir == JoystickDir.Right;
     }
 
     private JoystickDir EvaluateDirection()
