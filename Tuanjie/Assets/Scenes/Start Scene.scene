@@ -393,6 +393,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveAudioSource: {fileID: 0}
+  cargoMoveClip: {fileID: 8300000, guid: 6cb883b5803085f4f8adb8df7a96bf5b, type: 3}
 --- !u!1 &450831575
 GameObject:
   m_ObjectHideFlags: 0

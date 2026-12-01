@@ -6,14 +6,16 @@ public class AudioManager : MonoBehaviour
 
     public AudioSource moveAudioSource;
 
+    public AudioClip cargoMoveClip;
     private void Awake()
     {
-        if (instance != this)
+        if (instance != null && instance != this)
         {
             Destroy(gameObject);
         }
         if (moveAudioSource != null)
         {
+            moveAudioSource.clip = cargoMoveClip;
             moveAudioSource.loop = true;
             moveAudioSource.playOnAwake = false;
             moveAudioSource.Stop();
@@ -21,7 +23,11 @@ public class AudioManager : MonoBehaviour
     }
 
     public void PlayMoveSound()
+
     {
+        if (moveAudioSource.clip != cargoMoveClip) {
+            moveAudioSource.clip = cargoMoveClip;
+        }
         if (moveAudioSource != null && !moveAudioSource.isPlaying)
         {
             moveAudioSource.Play();
