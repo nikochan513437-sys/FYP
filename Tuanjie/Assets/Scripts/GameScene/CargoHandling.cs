@@ -20,6 +20,9 @@ public class CargoHandling : MonoBehaviour
     public bool reached1;
     public bool reached2;
 
+    public bool hasStoppedZ = false;
+    public bool hasStoppedX = false;
+
     private void Start()
     {
         if (Cargo != null)
@@ -77,6 +80,7 @@ public class CargoHandling : MonoBehaviour
             {
                 pos.z = targetZ;
                 Cargo.transform.position = pos;
+                hasStoppedZ = true;
                 _movingBackward = false;
             }
             else
@@ -98,6 +102,7 @@ public class CargoHandling : MonoBehaviour
             {
                 pos.x = targetX;
                 Cargo.transform.position = pos;
+                hasStoppedX = true;
                 _movingLeft = false;
             }
             else

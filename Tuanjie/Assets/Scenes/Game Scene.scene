@@ -3990,7 +3990,7 @@ MonoBehaviour:
   DetactLine: {fileID: 1555973576}
   ButtonCheck: {fileID: 1155010022}
   AnimationToggle: {fileID: 553771594}
-  cargoHandling: {fileID: 0}
+  cargoHandling: {fileID: 2128586890}
 --- !u!114 &1155010020
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6605,6 +6605,8 @@ MonoBehaviour:
   targetX: 15
   reached1: 0
   reached2: 0
+  hasStoppedZ: 0
+  hasStoppedX: 0
 --- !u!1001 &2144331568
 PrefabInstance:
   m_ObjectHideFlags: 0

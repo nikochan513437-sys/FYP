@@ -175,6 +175,7 @@ public class GameTutorialLoading : MonoBehaviour
 
     public void Stage6()
     {
+
         InputDevice device = InputDevices.GetDeviceAtXRNode(XRNode.Head);
         if (!doOnce)
         {
@@ -201,8 +202,9 @@ public class GameTutorialLoading : MonoBehaviour
             ChangeHintText("Now drag the joystick to IN");
             doOnce = true;
         }
-        if (cargoHandling.reached1) {
+        if (cargoHandling.hasStoppedZ) {
             stageFinish = true;
+            ChangeHintText("test1");
         }
     }
     public void Stage8()
@@ -212,7 +214,7 @@ public class GameTutorialLoading : MonoBehaviour
             ChangeHintText("Now drag the joystick to LEFT");
             doOnce = true;
         }
-        if (cargoHandling.reached2)
+        if (cargoHandling.hasStoppedX)
         {
             stageFinish = true;
             ChangeHintText("Congratulation! You complted this tutorial");
