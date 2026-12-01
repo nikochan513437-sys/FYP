@@ -124,9 +124,10 @@ public class CargoHandling : MonoBehaviour
             {
                 moveAudioSource.Play();
             }
-            else {
-                StopMoveSound();
-            }
+        }
+        else
+        {
+            StopMoveSound();
         }
 
     }
