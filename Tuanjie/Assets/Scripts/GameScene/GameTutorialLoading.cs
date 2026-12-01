@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.XR;
 
 public class GameTutorialLoading : MonoBehaviour
 {
@@ -16,6 +17,9 @@ public class GameTutorialLoading : MonoBehaviour
     public GameObject PlayerMovement;
     public TiggerDetect DetactLine;
     public ButtonCheck ButtonCheck;
+    public AnimationToggle AnimationToggle;
+
+
 
     void Start()
     {
@@ -62,6 +66,10 @@ public class GameTutorialLoading : MonoBehaviour
         if (gameStage == 5 && modeCorrect)
         {
             Stage5();
+        }
+        if (gameStage == 6 && modeCorrect)
+        {
+            Stage6();
         }
 
         CheckStageFinish();
@@ -153,6 +161,37 @@ public class GameTutorialLoading : MonoBehaviour
         {
             stageFinish = true;
             worldCanvasControl.ControlWorldObj("Off", 5);
+        }
+    }
+
+    public void Stage6()
+    {
+        InputDevice device = InputDevices.GetDeviceAtXRNode(XRNode.Head);
+        if (!doOnce)
+        {
+            ChangeHintText("Now look at your partner to get the confirmation");
+            doOnce = true;
+            AnimationToggle.AnimationPlayLoop(true);
+        }
+        if (device.TryGetFeatureValue(CommonUsages.deviceRotation, out Quaternion rotation))
+        {
+            Vector3 ang = rotation.eulerAngles;
+            float yaw = ang.y;
+            float pitch = ang.x;
+            if (pitch > -20 && pitch < 20 && yaw > 70 && yaw < 160)
+            {
+                stageFinish = true;
+            }
+        }
+    }
+
+    public void Stage7()
+    {
+        if (!doOnce)
+        {
+            ChangeHintText("Now drag the joystick to IN");
+            doOnce = true;
+            AnimationToggle.AnimationPlayLoop(true);
         }
     }
 }
