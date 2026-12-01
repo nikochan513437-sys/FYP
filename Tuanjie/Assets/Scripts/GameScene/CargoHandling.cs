@@ -23,8 +23,11 @@ public class CargoHandling : MonoBehaviour
     public bool hasStoppedZ = false;
     public bool hasStoppedX = false;
 
+   private AudioManager audioManager;
+
     private void Start()
     {
+        audioManager = AudioManager.instance;
         if (Cargo != null)
         {
             _moveSignZ = Cargo.transform.position.z <= targetZ ? 1f : -1f;
@@ -110,6 +113,14 @@ public class CargoHandling : MonoBehaviour
                 pos.x = nextX;
                 Cargo.transform.position = pos;
             }
+        }
+
+        if (_movingBackward || _movingLeft)
+        {
+            audioManager.PlayMoveSound();
+        }
+        else {
+            audioManager.StopMoveSound();
         }
     }
 }
