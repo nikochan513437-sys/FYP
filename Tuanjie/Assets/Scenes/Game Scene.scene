@@ -4017,7 +4017,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6598815579406187037, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6155,6 +6155,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4356877828898064976, guid: f13c9b5da8bc7654bab8bccda5ffa901, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2128586888}
+    - targetCorrespondingSourceObject: {fileID: 4356877828898064976, guid: f13c9b5da8bc7654bab8bccda5ffa901, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2128586890}
     - targetCorrespondingSourceObject: {fileID: -557161914515280477, guid: f13c9b5da8bc7654bab8bccda5ffa901, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1150601651}
@@ -6238,6 +6241,11 @@ MonoBehaviour:
   currentDir: 0
   isActive: 0
   debugAxisDelta: {x: 0, y: 0, z: 0}
+  isBack: 0
+  isForward: 0
+  isRight: 0
+  isLeft: 0
+  isCenter: 0
 --- !u!114 &2128586889
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6335,6 +6343,21 @@ MonoBehaviour:
   m_StartingHoverFilters: []
   m_StartingSelectFilters: []
   m_StartingInteractionStrengthFilters: []
+--- !u!114 &2128586890
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2128586886}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 511923070dcc11d4583a0168377b3637, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  JoyStick: {fileID: 2128586888}
+  Cargo: {fileID: 1977791580}
+  gameTutorialLoading: {fileID: 1155010019}
 --- !u!1001 &2130424978
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18532,6 +18555,11 @@ MonoBehaviour:
   currentDir: 0
   isActive: 0
   debugAxisDelta: {x: 0, y: 0, z: 0}
+  isBack: 0
+  isForward: 0
+  isRight: 0
+  isLeft: 0
+  isCenter: 0
 --- !u!33 &8933156303365401224
 MeshFilter:
   m_ObjectHideFlags: 0

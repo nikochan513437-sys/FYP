@@ -71,6 +71,10 @@ public class GameTutorialLoading : MonoBehaviour
         {
             Stage6();
         }
+        if (gameStage == 6 && modeCorrect)
+        {
+            Stage7();
+        }
 
         CheckStageFinish();
     }
