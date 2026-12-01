@@ -1,5 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class CargoHandling : MonoBehaviour
@@ -23,11 +25,12 @@ public class CargoHandling : MonoBehaviour
     public bool hasStoppedZ = false;
     public bool hasStoppedX = false;
 
-   private AudioManager audioManager;
+    public AudioSource moveAudioSource;
+
 
     private void Start()
     {
-        audioManager = AudioManager.instance;
+        
         if (Cargo != null)
         {
             _moveSignZ = Cargo.transform.position.z <= targetZ ? 1f : -1f;
@@ -117,10 +120,22 @@ public class CargoHandling : MonoBehaviour
 
         if (_movingBackward || _movingLeft)
         {
-            audioManager.PlayMoveSound();
+            if (!moveAudioSource.isPlaying)
+            {
+                moveAudioSource.Play();
+            }
+            else {
+                StopMoveSound();
+            }
         }
-        else {
-            audioManager.StopMoveSound();
+
+    }
+
+    private void StopMoveSound()
+    {
+        if (moveAudioSource.isPlaying)
+        {
+            moveAudioSource.Stop();
         }
     }
 }

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.XR;
+using UnityEngine.SceneManagement;
 
 public class GameTutorialLoading : MonoBehaviour
 {
@@ -218,6 +219,12 @@ public class GameTutorialLoading : MonoBehaviour
         {
             stageFinish = true;
             ChangeHintText("Congratulation! You complted this tutorial");
+            StartCoroutine(ReturnToMainMenu(3f));
         }
+    }
+
+    private IEnumerator ReturnToMainMenu(float delay) { 
+        yield return new WaitForSeconds(delay);
+        SceneManager.LoadScene("Start Scene");
     }
 }
