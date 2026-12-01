@@ -18,6 +18,7 @@ public class GameTutorialLoading : MonoBehaviour
     public TiggerDetect DetactLine;
     public ButtonCheck ButtonCheck;
     public AnimationToggle AnimationToggle;
+    public CargoHandling cargoHandling;
 
 
 
@@ -74,6 +75,10 @@ public class GameTutorialLoading : MonoBehaviour
         if (gameStage == 7 && modeCorrect)
         {
             Stage7();
+        }
+        if (gameStage == 8 && modeCorrect)
+        {
+            Stage8();
         }
 
         CheckStageFinish();
@@ -195,6 +200,21 @@ public class GameTutorialLoading : MonoBehaviour
         {
             ChangeHintText("Now drag the joystick to IN");
             doOnce = true;
+        }
+        if (cargoHandling.reached1) {
+            stageFinish = true;
+        }
+    }
+    public void Stage8()
+    {
+        if (!doOnce)
+        {
+            ChangeHintText("Now drag the joystick to LEFT");
+            doOnce = true;
+        }
+        if (cargoHandling.reached1)
+        {
+            stageFinish = true;
         }
     }
 }

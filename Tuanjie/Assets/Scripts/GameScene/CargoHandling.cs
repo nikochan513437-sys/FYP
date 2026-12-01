@@ -9,10 +9,12 @@ public class CargoHandling : MonoBehaviour
     public GameTutorialLoading gameTutorialLoading;
     public float moveSpeed = 1.5f;
     public float targetZ = 8f;
+    public float targetX = 15f;
 
     private bool _movingBackward = false;
     private bool _hasStopped = false;
     private float _moveSign = 1f;
+    public bool reached1;
 
     private void Start()
     {
@@ -24,7 +26,7 @@ public class CargoHandling : MonoBehaviour
 
     private void Update()
     {
-        if (gameTutorialLoading == null ) return;
+        if (gameTutorialLoading == null || gameTutorialLoading.gameStage == 7) return;
         if (Cargo == null || JoyStick == null || _hasStopped) return;
 
         if (JoyStick.isBack || JoyStick.currentDir == JoyStick.JoystickDir.Back)
@@ -40,10 +42,10 @@ public class CargoHandling : MonoBehaviour
             Vector3 pos = Cargo.transform.position;
             float nextZ = pos.z + _moveSign * moveSpeed * Time.deltaTime;
 
-            bool reached = (_moveSign > 0f && nextZ >= targetZ) ||
+            reached1 = (_moveSign > 0f && nextZ >= targetZ) ||
                            (_moveSign < 0f && nextZ <= targetZ);
 
-            if (reached)
+            if (reached1)
             {
                 pos.z = targetZ;
                 Cargo.transform.position = pos;
